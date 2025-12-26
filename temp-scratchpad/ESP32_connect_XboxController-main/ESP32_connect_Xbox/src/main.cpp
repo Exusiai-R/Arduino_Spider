@@ -145,15 +145,16 @@ void demoVibration_2()
 
 void setup()
 {
-  Serial.begin(115200);
+  Serial.begin(115200);// 波特率
 
   minihexa.begin();
-  servo1.attach_servo(1);
 
   Serial.println("Starting NimBLE Client");
   xboxController.begin();
-}
 
+  
+}
+float z = 0;
 void loop()
 {
   xboxController.onLoop();
@@ -165,15 +166,30 @@ void loop()
     }
     else
     {
+
       Serial.print(xbox_string());
+      
       float x = xboxController.xboxNotif.joyLHori;
       float y = xboxController.xboxNotif.joyLVert;
-    
-      //if(angle>=360)angle -=360;
-      //servo1.set_angle(true, angle, 100, true);
-      //Serial.print(angle);
-      //delay(1000);
-      //Serial.println("DONE");
+      
+      if(xboxController.xboxNotif.trigLT > 500){
+        if(z >= 3){
+          demoVibration_2();
+        }
+        else{
+          z += 0.1;
+        }
+       
+      }
+      if(xboxController.xboxNotif.trigRT > 500){
+        if(z <= 1){
+          demoVibration_2();
+        }
+        else{
+          z -= 0.1;
+        }
+       
+      }
       float vx = ((x-32767)/32767)*3;
       float vy = -((y-32767)/32767)*3;
 
@@ -181,14 +197,12 @@ void loop()
       if(fabs(vy)<1.0f) vy = 0.0f;
 
       vel = {vx, vy, 0.0f};
+      pos = {0.0f,0.0f,z};
+      att = {0.0f,0.0f,0.0f};
+
       minihexa.move(&vel, &pos, &att, 300, 1);
+      
       delay(100);
-      Serial.println(vx);
-      Serial.println(vy);
-      Serial.println("\n");
-      //demoVibration();
-      // demoVibration();
-      //demoVibration_2();
     }
   }
   else

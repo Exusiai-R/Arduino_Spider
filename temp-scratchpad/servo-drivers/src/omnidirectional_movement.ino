@@ -11,7 +11,6 @@ Vector_t pos = {0.0f,0.0f,0.0f};
 Euler_t att = {0.0f,0.0f,0.0f};
 
 void setup() {
-  Serial.begin(115200);
   minihexa.begin();
 
   servo1.attach_servo(1);
