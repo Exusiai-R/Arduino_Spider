@@ -1,0 +1,30 @@
+# Generated ESP-IDF output and downloaded dependencies
+/build/
+/managed_components/
+/releases/
+/tmp/
+/sdkconfig.old
+/main/assets/lang_config.h
+/main/mmap_generate_emoji.h
+mmap_generate_*.h
+.component_hash
+
+# Local tools and caches
+/.vscode/
+/.devcontainer/
+/.clangd
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+.cache/
+*.pyc
+*.pyo
+*.o
+*.obj
+*.elf
+*.map
+.DS_Store
+Thumbs.db
+
+# Source components, font binaries, sdkconfig, and dependencies.lock are tracked.

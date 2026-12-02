@@ -1,0 +1,5 @@
+/config.py
+/faces.bin
+/dist/
+__pycache__/
+*.py[cod]

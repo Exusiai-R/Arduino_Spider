@@ -1,0 +1,17 @@
+Third-party software
+
+LinearSVC.py is included unchanged from the MaixPy hand gesture classifier
+example maintained by Sipeed.
+
+Upstream project: https://github.com/sipeed/MaixPy
+Example: https://github.com/sipeed/MaixPy/tree/main/projects/app_hand_gesture_classifier
+Source: https://github.com/sipeed/MaixPy/blob/main/projects/app_hand_gesture_classifier/LinearSVC.py
+Source blob: 8c14287902f33027594c762a4e7a4eb15e7e18be
+Example author (upstream app.yaml): Taorye@Sipeed
+Copyright (c) 2023- Sipeed Ltd.
+License: Apache License, Version 2.0
+
+LICENSE.Sipeed-MaixPy reproduces the upstream repository's license notice,
+including notices for components named by that repository. This attribution
+covers the included upstream classifier; it does not assign a license to
+other project files or pretrained models distributed separately.

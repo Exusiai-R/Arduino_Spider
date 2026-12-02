@@ -1,0 +1,18 @@
+id: visiontest
+name: VisionTest1.16
+name[zh]: VisionTest
+version: 1.0.2
+author: Ran
+desc: 视觉程序整合
+desc[zh]: 使用线性支持向量机进行手势分类，支持快速启动
+files:
+  - app.yaml
+  - clf_dump.npz
+  - LinearSVC.py
+  - main.py
+  - config.py
+  - LICENSE.Sipeed-MaixPy
+  - NOTICE
+  - record_new_gesture.py
+  - trainSets.npz
+icon: ''
