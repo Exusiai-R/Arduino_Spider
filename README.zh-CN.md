@@ -8,12 +8,19 @@ Arduino Spider 是一套支持 Xbox 遥控、语音交互和摄像头感知的�
 
 ## 架构
 
-```mermaid
+![系统架构](docs/architecture.zh-CN.svg)
+
+<details>
+<summary>Mermaid 源码</summary>
+
+```text
 flowchart TD
     X["Xbox 手柄"] -->|Bluetooth| M["运动控制 ESP32"]
     V["语音 ESP32-S3"] <-->|UART| C["MaixPy 视觉"]
     C -->|UART| M
 ```
+
+</details>
 
 两路 UART 均使用 115200 波特率。视觉端向语音助手返回识别标签，并向运动端转发动作指令。消息格式见 [通信协议](docs/protocol.md)。
 
