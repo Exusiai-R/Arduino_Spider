@@ -8,12 +8,19 @@ Arduino Spider is a hexapod robot with Xbox control, voice interaction and camer
 
 ## Architecture
 
-```mermaid
+![System architecture](docs/architecture.svg)
+
+<details>
+<summary>Mermaid source</summary>
+
+```text
 flowchart TD
     X["Xbox controller"] -->|Bluetooth| M["Motion ESP32"]
     V["Voice ESP32-S3"] <-->|UART| C["MaixPy vision"]
     C -->|UART| M
 ```
+
+</details>
 
 Both UART links use 115200 baud. The vision board returns detected labels to the voice assistant and forwards motion commands. See [the protocol reference](docs/protocol.md) for message formats.
 
