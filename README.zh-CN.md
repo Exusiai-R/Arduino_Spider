@@ -6,6 +6,16 @@
 
 Arduino Spider 是一套支持 Xbox 遥控、语音交互和摄像头感知的六足机器人。ESP32 负责六足运动、机械臂、夹爪和灯光；MaixPy 开发板运行视觉程序，并转发运行小智的 ESP32-S3 发来的指令。
 
+![《设计与自然》课程成果展示上的六足机器人](docs/media/course-exhibition.webp)
+
+《设计与自然》课程成果展示，任课老师摄。
+
+## 灯光测试
+
+| 拆下外壳，测试 LED 灯带 | 装壳后的灯光效果 |
+| --- | --- |
+| <img src="docs/media/led-bench.webp" alt="LED strip" height="220"> | <img src="docs/media/illuminated-shell.webp" alt="Illuminated hexapod" height="220"> |
+
 ## 架构
 
 ![系统架构](docs/architecture.zh-CN.svg)

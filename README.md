@@ -6,6 +6,16 @@
 
 Arduino Spider is a hexapod robot with Xbox control, voice interaction and camera perception. An ESP32 controls the legs, arm, gripper and lighting. A MaixPy board runs vision and relays commands from an ESP32-S3 running Xiaozhi.
 
+![Assembled hexapod at the Design and Nature course exhibition](docs/media/course-exhibition.webp)
+
+Photographed by the course instructor at the *Design and Nature* exhibition.
+
+## Lighting test
+
+| LED strip with the shell removed | Lighting through the assembled shell |
+| --- | --- |
+| <img src="docs/media/led-bench.webp" alt="LED strip" height="220"> | <img src="docs/media/illuminated-shell.webp" alt="Illuminated hexapod" height="220"> |
+
 ## Architecture
 
 ![System architecture](docs/architecture.svg)
